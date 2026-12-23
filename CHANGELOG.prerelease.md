@@ -1,3 +1,7 @@
+## 11.2.0-alpha.2
+
+- Addon-docs: Keep test builds from crashing when docs config is missing - [#36274](https://github.com/storybookjs/storybook/pull/36274), thanks @ghengeveld!
+
 ## 11.2.0-alpha.1
 
 - Addon: Prevent Pseudo-State Prefix Matches - [#38364](https://github.com/storybookjs/storybook/pull/38364), thanks @TataGabriel!
